@@ -1,0 +1,16 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+dist-ssr/
+
+# Environment Variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs & OS Files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

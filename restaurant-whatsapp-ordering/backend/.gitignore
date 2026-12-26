@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs & Runtime
+logs/
+*.log
+npm-debug.log*
+.DS_Store
