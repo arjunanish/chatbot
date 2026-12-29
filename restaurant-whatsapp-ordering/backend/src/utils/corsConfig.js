@@ -11,7 +11,9 @@ const DEV_ORIGINS = [
 const VERCEL_ORIGIN_REGEX = /^https:\/\/[a-zA-Z0-9-]+\.vercel\.app$/;
 
 const getAllowedOrigins = () => {
-  const envOrigins = (process.env.FRONTEND_URL || '')
+  const envOrigins = (
+    process.env.FRONTEND_URL || 'https://chatbot-kappa-three-rcq524j2ip.vercel.app'
+  )
     .split(',')
     .map(normalizeOrigin)
     .filter(Boolean);

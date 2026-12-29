@@ -263,7 +263,9 @@ const handleIncoming = asyncHandler(async (req, res) => {
     ['hi', 'hii', 'hello', 'hey', 'start', 'restart', 'menu', 'order'].includes(normalizedGreeting);
 
   if (isGreetingTrigger) {
-    const frontendBase = (process.env.FRONTEND_URL || 'http://localhost:5173')
+    const frontendBase = (
+      process.env.FRONTEND_URL || 'https://chatbot-kappa-three-rcq524j2ip.vercel.app'
+    )
       .split(',')[0]
       .trim()
       .replace(/\/+$/, '');
